@@ -21,7 +21,7 @@
 
 ### Featured Project
 
-#### [Rowad Al-Omaraa Schools (`rowad-al-omaraa`)](https://github.com/hamoelzero/rowad-al-omaraa)
+#### [Rowad Al-Omaraa Schools (`rowad-al-omaraa`)](https://github.com/mohamedomar-web/rowad-al-omaraa)
 > Standalone dual-track WordPress theme & school operations platform — **[Live Demo](https://rowadalomaraa.site.je/)**
 
 - **Zero Third-Party Plugins:** All routing, roles, database schema, exams, and bus tracking built natively inside the theme.
