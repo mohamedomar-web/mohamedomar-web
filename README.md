@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Mohamed Omar 👋
 
-<!--
-**hamoelzero/hamoelzero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web & WordPress Developer** from **Egypt** — building custom WordPress themes, REST APIs, and modern web applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### Featured Project
+
+#### [Rowad Al-Omaraa Schools (`rowad-al-omaraa`)](https://github.com/hamoelzero/rowad-al-omaraa)
+> Standalone dual-track WordPress theme & school operations platform — **[Live Demo](https://rowadalomaraa.site.je/)**
+
+- **Zero Third-Party Plugins:** All routing, roles, database schema, exams, and bus tracking built natively inside the theme.
+- **Dual-Track Bilingual Architecture:** National Track (Arabic RTL) and International Track (English LTR).
+- **7 Role-Based Portals:** Admin, Scheduler, Student Affairs, Teacher, Student, Parent, and Bus Supervisor.
+- **21 Custom Relational MySQL Tables** (`wp_rao_*`) + **9 Custom WP REST API Controllers** (`/wp-json/rowad/v1/*`).
