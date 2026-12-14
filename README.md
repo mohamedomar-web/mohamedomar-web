@@ -16,15 +16,3 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-### Featured Project
-
-#### [Rowad Al-Omaraa Schools (`rowad-al-omaraa`)](https://github.com/mohamedomar-web/rowad-al-omaraa)
-> Standalone dual-track WordPress theme & school operations platform — **[Live Demo](https://rowadalomaraa.site.je/)**
-
-- **Zero Third-Party Plugins:** All routing, roles, database schema, exams, and bus tracking built natively inside the theme.
-- **Dual-Track Bilingual Architecture:** National Track (Arabic RTL) and International Track (English LTR).
-- **7 Role-Based Portals:** Admin, Scheduler, Student Affairs, Teacher, Student, Parent, and Bus Supervisor.
-- **21 Custom Relational MySQL Tables** (`wp_rao_*`) + **9 Custom WP REST API Controllers** (`/wp-json/rowad/v1/*`).
