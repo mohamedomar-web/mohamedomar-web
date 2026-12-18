@@ -2,6 +2,16 @@
 
 **Web, WordPress & MERN Stack Developer** from **Egypt** — building custom WordPress themes, REST APIs, and full-stack web applications.
 
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-mohamedomar--web.vercel.app-B85D3B?style=for-the-badge&logo=vercel&logoColor=FCFBF8)](https://mohamedomar-web.vercel.app)
+[![Telegram](https://img.shields.io/badge/Telegram-@mohammad009-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mohammad009)
+[![Email](https://img.shields.io/badge/Email-mohamed__dev11%40hotmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:mohamed_dev11@hotmail.com)
+
+---
+
+### 🌐 Portfolio & Featured Work
+
+Explore my live projects, case studies, and tech stack at **[mohamedomar-web.vercel.app](https://mohamedomar-web.vercel.app)** — built with Next.js 16, TypeScript, Tailwind CSS v4, and live GitHub API integration.
+
 ---
 
 ### Tech Stack
